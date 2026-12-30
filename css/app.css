@@ -1554,3 +1554,23 @@ p {
         transform: none;
     }
 }
+/* Home Banner Button Alignment */
+.home-hero + .hero-content {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 25px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.home-hero + .hero-content .hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+}
