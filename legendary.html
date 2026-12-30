@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover legendary automobiles that shaped generations of automotive excellence.">
+    <title>Journey Through Time | Legendary Cars</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/app.js" defer></script>
+    <style>
+        .legendary-page .hero {
+            height: auto;
+        }
+
+        .legendary-page .hero-image-button {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .legendary-page .hero-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .legendary-signature {
+            background: #A54B24;
+            color: #FFF9EF;
+            border-top: 1px solid #D4AF70;
+            border-bottom: 1px solid #D4AF70;
+        }
+
+        .legendary-signature .section-heading h2,
+        .legendary-signature .eyebrow {
+            color: #F5D69B;
+        }
+
+        .legendary-signature .section-heading p {
+            color: #FFF9EF;
+        }
+
+        .legendary-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 30px;
+        }
+
+        .legendary-single {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .legendary-page .car-card {
+            background: #FFF9EF;
+            color: #352218;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .legendary-page .car-card h3 {
+            color: #A54B24;
+        }
+
+        .legendary-page .car-card p {
+            color: #352218;
+        }
+
+        .legendary-page .car-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+        }
+
+        .legendary-page .car-card-content {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .legendary-story {
+            max-width: 950px;
+            margin: 0 auto;
+            text-align: center;
+            line-height: 1.9;
+        }
+
+        .legendary-story p {
+            margin-bottom: 20px;
+        }
+
+        @media (hover: hover) {
+            .legendary-page .car-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 15px 30px rgba(53, 34, 24, 0.25);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .legendary-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .legendary-page .car-card {
+                transition: none;
+            }
+
+            .legendary-page .car-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="legendary-page">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" class="active" aria-current="page" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button type="button" class="language-button" data-lang="en">EN</button>
+                <span>|</span>
+                <button type="button" class="language-button" data-lang="fr">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Legendary Cars Banner -->
+        <section class="hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/legendary-banner.png" data-caption-en="Legendary automobiles — extraordinary creations that transcend generations." data-caption-fr="Voitures légendaires — des créations extraordinaires qui traversent les générations.">
+                <img class="hero-image" src="images/legendary-banner.png" alt="Legendary automotive exhibition">
+            </button>
+            <button type="button" class="hero-expand lightbox-trigger" aria-label="Enlarge banner" data-image="images/legendary-banner.png" data-caption-en="Legendary automobiles — extraordinary creations that transcend generations." data-caption-fr="Voitures légendaires — des créations extraordinaires qui traversent les générations.">
+                <i class="fa-solid fa-expand"></i>
+            </button>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section welcome-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Beyond Ordinary Automobiles" data-fr="Au-delà des automobiles ordinaires">Beyond Ordinary Automobiles</span>
+                    <h2 data-en="Legends That Transcend Time" data-fr="Des légendes qui traversent le temps">Legends That Transcend Time</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="legendary-story">
+                    <p data-en="Some automobiles become more than instruments of transportation. Through remarkable craftsmanship, pioneering engineering and unforgettable design, they become enduring symbols of their generation." data-fr="Certaines automobiles deviennent bien plus que de simples moyens de transport. Grâce à un savoir-faire remarquable, une ingénierie novatrice et un design inoubliable, elles deviennent des symboles durables de leur génération.">Some automobiles become more than instruments of transportation. Through remarkable craftsmanship, pioneering engineering and unforgettable design, they become enduring symbols of their generation.</p>
+                    <p data-en="From the earliest motorized carriages to the magnificent luxury automobiles of today, every generation has produced exceptional creations that reflect its ambitions, technological achievements and artistic identity." data-fr="Des premiers véhicules motorisés aux magnifiques automobiles de luxe contemporaines, chaque génération a donné naissance à des créations exceptionnelles reflétant ses ambitions, ses progrès technologiques et son identité artistique.">From the earliest motorized carriages to the magnificent luxury automobiles of today, every generation has produced exceptional creations that reflect its ambitions, technological achievements and artistic identity.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Founding Legends -->
+        <section class="section legendary-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1886 – 1908</span>
+                    <h2 data-en="The Founding Legends" data-fr="Les légendes fondatrices">The Founding Legends</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Extraordinary inventions that changed the direction of human transportation." data-fr="Des inventions extraordinaires qui ont changé le cours des transports humains.">Extraordinary inventions that changed the direction of human transportation.</p>
+                </div>
+                <div class="legendary-grid">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1886-benz-patent-motorwagen.png" data-caption-en="1886 Benz Patent-Motorwagen — a landmark in automotive history." data-caption-fr="Benz Patent-Motorwagen de 1886 — un jalon de l'histoire automobile.">
+                            <img src="images/1886-benz-patent-motorwagen.png" alt="1886 Benz Patent-Motorwagen" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1886</span>
+                            <h3>Benz Patent-Motorwagen</h3>
+                            <p data-en="A pioneering gasoline-powered automobile that helped establish the foundations of modern motoring." data-fr="Une automobile pionnière à essence qui a contribué à établir les fondements de l'automobile moderne.">A pioneering gasoline-powered automobile that helped establish the foundations of modern motoring.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1908-ford-model-t.png" data-caption-en="1908 Ford Model T — an automobile that transformed personal mobility." data-caption-fr="Ford Model T de 1908 — une automobile qui a transformé la mobilité individuelle.">
+                            <img src="images/1908-ford-model-t.png" alt="1908 Ford Model T" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1908</span>
+                            <h3>Ford Model T</h3>
+                            <p data-en="A revolutionary automobile that helped bring personal transportation within reach of a wider population." data-fr="Une automobile révolutionnaire qui a contribué à rendre le transport individuel accessible à une population plus large.">A revolutionary automobile that helped bring personal transportation within reach of a wider population.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aristocratic Elegance -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1925</span>
+                    <h2 data-en="The Majesty of an Era" data-fr="La majesté d'une époque">The Majesty of an Era</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="When the automobile became an expression of prestige, artistry and distinction." data-fr="Lorsque l'automobile est devenue une expression de prestige, d'art et de distinction.">When the automobile became an expression of prestige, artistry and distinction.</p>
+                </div>
+                <div class="legendary-single">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1925-rolls-royce-phantom%20i.png" data-caption-en="1925 Rolls-Royce Phantom I — timeless British automotive elegance." data-caption-fr="Rolls-Royce Phantom I de 1925 — l'élégance automobile britannique intemporelle.">
+                            <img src="images/1925-rolls-royce-phantom%20i.png" alt="1925 Rolls-Royce Phantom I" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1925</span>
+                            <h3>Rolls-Royce Phantom I</h3>
+                            <p data-en="Magnificent proportions, distinguished craftsmanship and graceful details reflect an era in which luxury automobiles became works of art." data-fr="Des proportions magnifiques, un savoir-faire distingué et des détails gracieux reflètent une époque où les automobiles de luxe devenaient de véritables œuvres d'art.">Magnificent proportions, distinguished craftsmanship and graceful details reflect an era in which luxury automobiles became works of art.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- American Classics -->
+        <section class="section legendary-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1946 – 1948</span>
+                    <h2 data-en="The Golden American Classics" data-fr="Les grandes classiques américaines">The Golden American Classics</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="An unmistakable era of graceful silhouettes, polished chrome and renewed optimism." data-fr="Une époque reconnaissable à ses silhouettes gracieuses, ses chromes étincelants et son optimisme retrouvé.">An unmistakable era of graceful silhouettes, polished chrome and renewed optimism.</p>
+                </div>
+                <div class="legendary-grid">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1946-plymouth-special-deluxe.png" data-caption-en="1946 Plymouth Special Deluxe — classic postwar American styling." data-caption-fr="Plymouth Special Deluxe de 1946 — le style américain classique de l'après-guerre.">
+                            <img src="images/1946-plymouth-special-deluxe.png" alt="1946 Plymouth Special Deluxe" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1946</span>
+                            <h3>Plymouth Special Deluxe</h3>
+                            <p data-en="A distinguished example of postwar automotive design, combining practical transportation with unmistakable American character." data-fr="Un exemple distingué du design automobile d'après-guerre, associant transport pratique et caractère américain incomparable.">A distinguished example of postwar automotive design, combining practical transportation with unmistakable American character.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1948-plymouth-convertible.png" data-caption-en="1948 Plymouth Convertible — elegance and open-road freedom." data-caption-fr="Plymouth Cabriolet de 1948 — élégance et liberté sur la route.">
+                            <img src="images/1948-plymouth-convertible.png" alt="1948 Plymouth Convertible" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1948</span>
+                            <h3 data-en="Plymouth Convertible" data-fr="Plymouth Cabriolet">Plymouth Convertible</h3>
+                            <p data-en="A celebration of open-air motoring, graceful curves and the renewed spirit of freedom that characterized the postwar years." data-fr="Une célébration de la conduite à ciel ouvert, des courbes gracieuses et de l'esprit de liberté retrouvé qui caractérisait les années d'après-guerre.">A celebration of open-air motoring, graceful curves and the renewed spirit of freedom that characterized the postwar years.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contemporary Icons -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Contemporary Excellence" data-fr="L'excellence contemporaine">Contemporary Excellence</span>
+                    <h2 data-en="The Icons of Modern Luxury" data-fr="Les icônes du luxe moderne">The Icons of Modern Luxury</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Contemporary interpretations of comfort, innovation and exceptional automotive craftsmanship." data-fr="Des interprétations contemporaines du confort, de l'innovation et du savoir-faire automobile exceptionnel.">Contemporary interpretations of comfort, innovation and exceptional automotive craftsmanship.</p>
+                </div>
+                <div class="legendary-grid">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/mercedes-maybach-s-class.png" data-caption-en="Mercedes-Maybach S-Class — contemporary automotive refinement." data-caption-fr="Mercedes-Maybach Classe S — le raffinement automobile contemporain.">
+                            <img src="images/mercedes-maybach-s-class.png" alt="Mercedes-Maybach S-Class" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <h3 data-en="Mercedes-Maybach S-Class" data-fr="Mercedes-Maybach Classe S">Mercedes-Maybach S-Class</h3>
+                            <p data-en="A contemporary interpretation of distinguished luxury, combining sophisticated design with exceptional passenger comfort." data-fr="Une interprétation contemporaine du luxe distingué, associant design sophistiqué et confort exceptionnel des passagers.">A contemporary interpretation of distinguished luxury, combining sophisticated design with exceptional passenger comfort.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/lexus-ls500.png" data-caption-en="Lexus LS 500 — refined Japanese automotive craftsmanship." data-caption-fr="Lexus LS 500 — le savoir-faire automobile japonais raffiné.">
+                            <img src="images/lexus-ls500.png" alt="Lexus LS 500" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <h3>Lexus LS 500</h3>
+                            <p data-en="An expression of Japanese craftsmanship, refined proportions and attention to detail." data-fr="Une expression du savoir-faire japonais, des proportions raffinées et de l'attention portée aux détails.">An expression of Japanese craftsmanship, refined proportions and attention to detail.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/bmw-7-series-black.png" data-caption-en="BMW 7 Series — contemporary executive automotive design." data-caption-fr="BMW Série 7 — le design automobile contemporain de prestige.">
+                            <img src="images/bmw-7-series-black.png" alt="Black BMW 7 Series" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <h3 data-en="BMW 7 Series" data-fr="BMW Série 7">BMW 7 Series</h3>
+                            <p data-en="A distinctive combination of executive elegance, advanced technology and modern automotive engineering." data-fr="Une combinaison distinctive d'élégance, de technologie avancée et d'ingénierie automobile moderne.">A distinctive combination of executive elegance, advanced technology and modern automotive engineering.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/2025-range-rover-autobiography.png" data-caption-en="2025 Range Rover Autobiography — luxury and versatility." data-caption-fr="Range Rover Autobiography 2025 — luxe et polyvalence.">
+                            <img src="images/2025-range-rover-autobiography.png" alt="2025 Range Rover Autobiography" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">2025</span>
+                            <h3>Range Rover Autobiography</h3>
+                            <p data-en="A modern expression of luxury and versatility, combining a commanding presence with refined contemporary design." data-fr="Une expression moderne du luxe et de la polyvalence, associant une présence imposante à un design contemporain raffiné.">A modern expression of luxury and versatility, combining a commanding presence with refined contemporary design.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Signature -->
+        <section class="section legendary-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Legacy Continues" data-fr="L'héritage se poursuit">The Legacy Continues</span>
+                    <h2 data-en="Tomorrow's Legends Begin with Imagination" data-fr="Les légendes de demain naissent de l'imagination">Tomorrow's Legends Begin with Imagination</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Discover our original fictional crystal automobile concepts and explore a world beyond the boundaries of contemporary design." data-fr="Découvrez nos concepts automobiles fictifs en cristal et explorez un monde au-delà des limites du design contemporain.">Discover our original fictional crystal automobile concepts and explore a world beyond the boundaries of contemporary design.</p>
+                    <a href="gallery.html#future-collection" class="btn btn-primary" data-en="Discover Our Future Collection" data-fr="Découvrez notre collection du futur">Discover Our Future Collection</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="A celebration of automotive history, craftsmanship and imagination." data-fr="Une célébration de l'histoire automobile, du savoir-faire et de l'imagination.">A celebration of automotive history, craftsmanship and imagination.</p>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="innovation.html">Innovation</a>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="about.html" data-en="About" data-fr="À propos">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational portfolio project. Automobile illustrations are artistic interpretations. No affiliation with automobile manufacturers." data-fr="Un projet de portfolio éducatif indépendant. Les illustrations automobiles sont des interprétations artistiques. Aucune affiliation avec les constructeurs automobiles.">An independent educational portfolio project. Automobile illustrations are artistic interpretations. No affiliation with automobile manufacturers.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" id="lightboxPrev" class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <figure class="lightbox-content">
+            <img id="lightboxImage" src="images/logo.png" alt="Enlarged automobile">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" id="lightboxNext" class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</body>
+</html>

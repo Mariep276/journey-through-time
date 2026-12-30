@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the remarkable history and evolution of the automobile through Journey Through Time.">
+    <title>Journey Through Time | History</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="js/app.js" defer></script>
+    <style>
+        .history-page .hero {
+            min-height: 0;
+            height: auto;
+        }
+
+        .history-page .hero-image-button {
+            position: relative;
+            height: auto;
+        }
+
+        .history-page .hero-image {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .history-page .history-image {
+            max-width: 800px;
+            margin: 35px auto 0;
+        }
+
+        .history-page .history-image img {
+            aspect-ratio: auto;
+            object-fit: contain;
+        }
+
+        .history-page .timeline-item {
+            color: var(--text);
+        }
+
+        .history-page .history-image .car-card-content {
+            color: var(--text);
+        }
+
+        .history-page .history-image h3 {
+            color: var(--chocolate);
+        }
+    </style>
+</head>
+<body class="history-page">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" class="active" aria-current="page" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button type="button" class="language-button active" data-lang="en">EN</button>
+                <span>|</span>
+                <button type="button" class="language-button" data-lang="fr">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- History Banner -->
+        <section class="hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/history-banner.png" data-caption-en="The remarkable history of the automobile — a journey through generations of invention and craftsmanship." data-caption-fr="L'histoire remarquable de l'automobile — un voyage à travers des générations d'invention et de savoir-faire.">
+                <img class="hero-image" src="images/history-banner.png" alt="The history of automotive evolution">
+            </button>
+            <button type="button" class="hero-expand lightbox-trigger" aria-label="Enlarge banner" data-image="images/history-banner.png" data-caption-en="The remarkable history of the automobile." data-caption-fr="L'histoire remarquable de l'automobile.">
+                <i class="fa-solid fa-expand"></i>
+            </button>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section welcome-section">
+            <div class="container section-heading">
+                <span class="eyebrow" data-en="Where It All Began" data-fr="Là où tout a commencé">Where It All Began</span>
+                <h2 data-en="The Story of the Automobile" data-fr="L'histoire de l'automobile">The Story of the Automobile</h2>
+                <div class="decorative-line"></div>
+                <p data-en="The automobile transformed the way humanity travels, works and experiences the world. From experimental motorized carriages to sophisticated modern vehicles, its history reflects generations of imagination, determination and innovation." data-fr="L'automobile a transformé notre manière de voyager, de travailler et de découvrir le monde. Des premières voitures motorisées aux véhicules modernes sophistiqués, son histoire témoigne de générations d'imagination, de détermination et d'innovation.">The automobile transformed the way humanity travels, works and experiences the world. From experimental motorized carriages to sophisticated modern vehicles, its history reflects generations of imagination, determination and innovation.</p>
+                <p data-en="Travel through the defining moments that shaped automotive history." data-fr="Découvrez les moments déterminants qui ont façonné l'histoire automobile.">Travel through the defining moments that shaped automotive history.</p>
+            </div>
+        </section>
+
+        <!-- Birth of the Automobile -->
+        <section class="section signature-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1886–1919</span>
+                    <h2 data-en="The Birth of a Revolution" data-fr="La naissance d'une révolution">The Birth of a Revolution</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="An extraordinary invention changed the course of transportation forever." data-fr="Une invention extraordinaire a changé à jamais le cours des transports.">An extraordinary invention changed the course of transportation forever.</p>
+                </div>
+                <article class="car-card history-image">
+                    <button type="button" class="image-button lightbox-trigger" data-image="images/1886-benz-patent-motorwagen.png" data-caption-en="1886 Benz Patent-Motorwagen — an artistic interpretation of a pioneering gasoline-powered automobile." data-caption-fr="Benz Patent-Motorwagen de 1886 — une interprétation artistique d'une automobile à essence pionnière.">
+                        <img src="images/1886-benz-patent-motorwagen.png" alt="1886 Benz Patent-Motorwagen" loading="lazy">
+                        <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                    </button>
+                    <div class="car-card-content">
+                        <span class="car-year">1886</span>
+                        <h3>Benz Patent-Motorwagen</h3>
+                        <p data-en="Karl Benz patented his motor vehicle in 1886, establishing an important milestone in the development of the modern automobile." data-fr="Karl Benz a breveté son véhicule motorisé en 1886, établissant une étape importante dans le développement de l'automobile moderne.">Karl Benz patented his motor vehicle in 1886, establishing an important milestone in the development of the modern automobile.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Historical Timeline -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Defining Moments" data-fr="Moments déterminants">Defining Moments</span>
+                    <h2 data-en="The Historical Timeline" data-fr="La chronologie historique">The Historical Timeline</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <span class="timeline-year">1886</span>
+                        <h3 data-en="The Benz Patent" data-fr="Le brevet de Benz">The Benz Patent</h3>
+                        <p data-en="Karl Benz received a patent for his three-wheeled gasoline-powered motor vehicle in Germany." data-fr="Karl Benz obtient en Allemagne un brevet pour son véhicule motorisé à essence à trois roues.">Karl Benz received a patent for his three-wheeled gasoline-powered motor vehicle in Germany.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1888</span>
+                        <h3 data-en="Bertha Benz Makes History" data-fr="Bertha Benz entre dans l'histoire">Bertha Benz Makes History</h3>
+                        <p data-en="Bertha Benz undertook a pioneering long-distance automobile journey, demonstrating the practical potential of motorized transportation." data-fr="Bertha Benz réalise un voyage automobile pionnier de longue distance, démontrant le potentiel pratique du transport motorisé.">Bertha Benz undertook a pioneering long-distance automobile journey, demonstrating the practical potential of motorized transportation.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1894</span>
+                        <h3 data-en="The Benz Velo" data-fr="La Benz Velo">The Benz Velo</h3>
+                        <p data-en="The Benz Velo became one of the earliest automobiles produced in significant numbers." data-fr="La Benz Velo devient l'une des premières automobiles produites en quantité importante.">The Benz Velo became one of the earliest automobiles produced in significant numbers.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1903</span>
+                        <h3 data-en="The Ford Motor Company" data-fr="La Ford Motor Company">The Ford Motor Company</h3>
+                        <p data-en="The Ford Motor Company was founded, introducing its Model A during its first year of operation." data-fr="La Ford Motor Company est fondée et présente son modèle A durant sa première année d'activité.">The Ford Motor Company was founded, introducing its Model A during its first year of operation.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1908</span>
+                        <h3 data-en="The Ford Model T" data-fr="La Ford modèle T">The Ford Model T</h3>
+                        <p data-en="The introduction of the Model T helped make automobile ownership accessible to a much wider population." data-fr="L'introduction du modèle T contribue à rendre la possession d'une automobile accessible à une population beaucoup plus large.">The introduction of the Model T helped make automobile ownership accessible to a much wider population.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1912</span>
+                        <h3 data-en="The Electric Starter" data-fr="Le démarreur électrique">The Electric Starter</h3>
+                        <p data-en="Cadillac introduced an electric self-starter on its production automobiles, reducing the need for manual engine cranking." data-fr="Cadillac introduit un démarreur électrique sur ses automobiles de série, réduisant la nécessité de démarrer le moteur à la manivelle.">Cadillac introduced an electric self-starter on its production automobiles, reducing the need for manual engine cranking.</p>
+                    </article>
+                    <article class="timeline-item">
+                        <span class="timeline-year">1913</span>
+                        <h3 data-en="The Moving Assembly Line" data-fr="La chaîne de montage mobile">The Moving Assembly Line</h3>
+                        <p data-en="Ford introduced moving assembly-line production at its Highland Park plant, transforming automotive manufacturing." data-fr="Ford introduit la chaîne de montage mobile dans son usine de Highland Park, transformant la fabrication automobile.">Ford introduced moving assembly-line production at its Highland Park plant, transforming automotive manufacturing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Golden Age -->
+        <section class="section signature-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1920–1939</span>
+                    <h2 data-en="The Golden Age of Elegance" data-fr="L'âge d'or de l'élégance">The Golden Age of Elegance</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Automobiles became expressions of prestige, individuality and exceptional craftsmanship. Luxury manufacturers and specialist coachbuilders created vehicles that combined engineering with artistic beauty." data-fr="Les automobiles deviennent des expressions de prestige, d'individualité et de savoir-faire exceptionnel. Les constructeurs de luxe et les carrossiers spécialisés créent des véhicules alliant ingénierie et beauté artistique.">Automobiles became expressions of prestige, individuality and exceptional craftsmanship. Luxury manufacturers and specialist coachbuilders created vehicles that combined engineering with artistic beauty.</p>
+                </div>
+                <article class="car-card history-image">
+                    <button type="button" class="image-button lightbox-trigger" data-image="images/1925-rolls-royce-phantom%20i.png" data-caption-en="1925 Rolls-Royce Phantom I — an artistic tribute to British automotive elegance." data-caption-fr="Rolls-Royce Phantom I de 1925 — un hommage artistique à l'élégance automobile britannique.">
+                        <img src="images/1925-rolls-royce-phantom%20i.png" alt="1925 Rolls-Royce Phantom I" loading="lazy">
+                        <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                    </button>
+                    <div class="car-card-content">
+                        <span class="car-year">1925</span>
+                        <h3>Rolls-Royce Phantom I</h3>
+                        <p data-en="Introduced in 1925, the Phantom represented the tradition of British luxury engineering and individually crafted coachwork." data-fr="Présentée en 1925, la Phantom représente la tradition britannique de l'ingénierie de luxe et de la carrosserie artisanale.">Introduced in 1925, the Phantom represented the tradition of British luxury engineering and individually crafted coachwork.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Postwar Era -->
+        <section class="section collection-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1940–1959</span>
+                    <h2 data-en="A World Reimagined" data-fr="Un monde réinventé">A World Reimagined</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Following the Second World War, civilian automobile production expanded again. New designs, expressive chrome details and increasing consumer demand helped shape a distinctive era of automotive culture." data-fr="Après la Seconde Guerre mondiale, la production automobile civile reprend son essor. Les nouveaux designs, les détails chromés et la demande croissante façonnent une époque distinctive de la culture automobile.">Following the Second World War, civilian automobile production expanded again. New designs, expressive chrome details and increasing consumer demand helped shape a distinctive era of automotive culture.</p>
+                </div>
+                <div class="two-column-grid">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1946-plymouth-special-deluxe.png" data-caption-en="1946 Plymouth Special Deluxe — an artistic representation of postwar American motoring." data-caption-fr="Plymouth Special Deluxe de 1946 — une représentation artistique de l'automobile américaine d'après-guerre.">
+                            <img src="images/1946-plymouth-special-deluxe.png" alt="1946 Plymouth Special Deluxe" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1946</span>
+                            <h3>Plymouth Special Deluxe</h3>
+                            <p data-en="A tribute to the return of civilian automobile manufacturing after the war." data-fr="Un hommage à la reprise de la production automobile civile après la guerre.">A tribute to the return of civilian automobile manufacturing after the war.</p>
+                        </div>
+                    </article>
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1948-plymouth-convertible.png" data-caption-en="1948 Plymouth Convertible — the spirit of postwar American automotive design." data-caption-fr="Plymouth décapotable de 1948 — l'esprit du design automobile américain d'après-guerre.">
+                            <img src="images/1948-plymouth-convertible.png" alt="1948 Plymouth Convertible" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1948</span>
+                            <h3 data-en="Plymouth Convertible" data-fr="Plymouth décapotable">Plymouth Convertible</h3>
+                            <p data-en="Open-air motoring, graceful curves and the renewed spirit of freedom." data-fr="La conduite à ciel ouvert, les courbes élégantes et un esprit de liberté retrouvé.">Open-air motoring, graceful curves and the renewed spirit of freedom.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Performance and Technology -->
+        <section class="section signature-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">1960–1999</span>
+                    <h2 data-en="Performance Meets Technology" data-fr="La performance rencontre la technologie">Performance Meets Technology</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Four decades of transformation brought new ambitions, new challenges and remarkable technological progress." data-fr="Quatre décennies de transformation apportent de nouvelles ambitions, de nouveaux défis et des progrès technologiques remarquables.">Four decades of transformation brought new ambitions, new challenges and remarkable technological progress.</p>
+                </div>
+                <div class="era-grid">
+                    <article class="era-card">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <span class="era-years">1960–1969</span>
+                        <h3 data-en="The Performance Era" data-fr="L'ère de la performance">The Performance Era</h3>
+                        <p data-en="Sports cars, muscle cars and motorsport inspired a generation of automotive enthusiasts." data-fr="Les voitures sportives, les muscle cars et la compétition automobile inspirent une génération de passionnés.">Sports cars, muscle cars and motorsport inspired a generation of automotive enthusiasts.</p>
+                    </article>
+                    <article class="era-card">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span class="era-years">1970–1979</span>
+                        <h3 data-en="A Changing Industry" data-fr="Une industrie en mutation">A Changing Industry</h3>
+                        <p data-en="Energy crises, emissions regulations and fuel economy reshaped automotive priorities." data-fr="Les crises énergétiques, les normes antipollution et l'économie de carburant redéfinissent les priorités automobiles.">Energy crises, emissions regulations and fuel economy reshaped automotive priorities.</p>
+                    </article>
+                    <article class="era-card">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span class="era-years">1980–1999</span>
+                        <h3 data-en="The Electronic Revolution" data-fr="La révolution électronique">The Electronic Revolution</h3>
+                        <p data-en="Electronic engine management, advanced safety systems and computerized engineering became increasingly important." data-fr="La gestion électronique des moteurs, les systèmes de sécurité avancés et l'ingénierie informatisée prennent une importance croissante.">Electronic engine management, advanced safety systems and computerized engineering became increasingly important.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern Automotive History -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Twenty-First Century" data-fr="Le vingt et unième siècle">The Twenty-First Century</span>
+                    <h2 data-en="The Modern Automobile" data-fr="L'automobile moderne">The Modern Automobile</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Contemporary automotive design combines luxury, digital technology, electrification and increasingly sophisticated driver-assistance systems." data-fr="Le design automobile contemporain associe luxe, technologie numérique, électrification et systèmes d'assistance à la conduite de plus en plus sophistiqués.">Contemporary automotive design combines luxury, digital technology, electrification and increasingly sophisticated driver-assistance systems.</p>
+                </div>
+                <article class="car-card history-image">
+                    <button type="button" class="image-button lightbox-trigger" data-image="images/2025-range-rover-autobiography.png" data-caption-en="2025 Range Rover Autobiography — an artistic interpretation of contemporary automotive luxury." data-caption-fr="Range Rover Autobiography 2025 — une interprétation artistique du luxe automobile contemporain.">
+                        <img src="images/2025-range-rover-autobiography.png" alt="2025 Range Rover Autobiography" loading="lazy">
+                        <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                    </button>
+                    <div class="car-card-content">
+                        <span class="car-year">2025</span>
+                        <h3>Range Rover Autobiography</h3>
+                        <p data-en="A contemporary expression of luxury, versatility and refined automotive design." data-fr="Une expression contemporaine du luxe, de la polyvalence et du design automobile raffiné.">A contemporary expression of luxury, versatility and refined automotive design.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="section future-section">
+            <div class="container section-heading">
+                <span class="eyebrow" data-en="Beyond History" data-fr="Au-delà de l'histoire">Beyond History</span>
+                <h2 data-en="Tomorrow Begins with Imagination" data-fr="Demain commence par l'imagination">Tomorrow Begins with Imagination</h2>
+                <div class="decorative-line"></div>
+                <p data-en="Every generation brings new possibilities. Our exclusive artistic concepts, Crystal Vision 2045 and Crystal Velocity 3000, celebrate the freedom to imagine an extraordinary automotive future." data-fr="Chaque génération apporte de nouvelles possibilités. Nos concepts artistiques exclusifs, La Vision de Cristal 2045 et Vitesse de Cristal 3000, célèbrent la liberté d'imaginer un avenir automobile extraordinaire.">Every generation brings new possibilities. Our exclusive artistic concepts, Crystal Vision 2045 and Crystal Velocity 3000, celebrate the freedom to imagine an extraordinary automotive future.</p>
+                <div class="section-action">
+                    <a href="gallery.html#future-collection" class="btn btn-primary" data-en="Discover Our Future Collection" data-fr="Découvrez notre collection du futur">Discover Our Future Collection</a>
+                    <a href="decades.html" class="btn btn-outline" data-en="Explore the Decades" data-fr="Explorez les décennies">Explore the Decades</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="Celebrating automotive history, elegance and imagination." data-fr="Célébrer l'histoire automobile, l'élégance et l'imagination.">Celebrating automotive history, elegance and imagination.</p>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="gallery.html#future-collection" data-en="Future Concepts" data-fr="Concepts du futur">Future Concepts</a>
+                <a href="about.html" data-en="About" data-fr="À propos">About</a>
+                <a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational and artistic portfolio project. Vehicle illustrations are artistic interpretations. Future concepts are fictional." data-fr="Un projet de portfolio éducatif et artistique indépendant. Les illustrations automobiles sont des interprétations artistiques. Les concepts du futur sont fictifs.">An independent educational and artistic portfolio project. Vehicle illustrations are artistic interpretations. Future concepts are fictional.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <button type="button" class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <figure class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-next" id="lightboxNext" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- Back to Top -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</body>
+</html>

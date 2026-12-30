@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the inventions and technological innovations that transformed the automobile.">
+    <title>Journey Through Time | Innovation</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="js/app.js" defer></script>
+    <style>
+        .innovation-page .hero {
+            min-height: 0;
+        }
+
+        .innovation-page .hero-image-button {
+            position: relative;
+            height: auto;
+        }
+
+        .innovation-page .hero-image {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .innovation-page .innovation-grid .innovation-card:nth-child(even) {
+            background: #A54B24;
+            color: var(--ivory);
+        }
+
+        .innovation-page .innovation-card:nth-child(even) h3,
+        .innovation-page .innovation-card:nth-child(even) i {
+            color: var(--gold-light);
+        }
+
+        .innovation-page .innovation-article {
+            max-width: 1050px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .innovation-page .innovation-article p {
+            font-size: 1.08rem;
+            margin-bottom: 20px;
+        }
+
+        .innovation-page .concept-exhibition {
+            max-width: 850px;
+            margin: 35px auto 0;
+        }
+
+        .innovation-page .concept-exhibition .car-card {
+            color: var(--text);
+        }
+
+        .innovation-page .concept-exhibition h3 {
+            color: var(--burnt-orange);
+        }
+
+        .innovation-page .concept-exhibition .image-button img {
+            aspect-ratio: auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body class="innovation-page">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="main-navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" class="active" aria-current="page" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button class="language-button active" type="button" data-lang="en">EN</button>
+                <span>|</span>
+                <button class="language-button" type="button" data-lang="fr">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Innovation Banner -->
+        <section class="hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/innovation-banner.png" data-caption-en="Automotive innovation — from engineering drawings to the transportation of tomorrow." data-caption-fr="L'innovation automobile — des dessins techniques aux moyens de transport de demain.">
+                <img class="hero-image" src="images/innovation-banner.png" alt="Automotive innovation and engineering">
+            </button>
+            <button type="button" class="hero-expand lightbox-trigger" aria-label="Enlarge banner" data-image="images/innovation-banner.png" data-caption-en="Automotive innovation — from engineering drawings to the transportation of tomorrow." data-caption-fr="L'innovation automobile — des dessins techniques aux moyens de transport de demain.">
+                <i class="fa-solid fa-expand"></i>
+            </button>
+        </section>
+
+        <!-- Introduction -->
+        <section class="section welcome-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Power of Human Imagination" data-fr="La puissance de l'imagination humaine">The Power of Human Imagination</span>
+                    <h2 data-en="The Art of Automotive Innovation" data-fr="L'art de l'innovation automobile">The Art of Automotive Innovation</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Behind every extraordinary automobile lies a remarkable story of engineering, experimentation and human ingenuity." data-fr="Derrière chaque automobile extraordinaire se cache une histoire remarquable d'ingénierie, d'expérimentation et de génie humain.">Behind every extraordinary automobile lies a remarkable story of engineering, experimentation and human ingenuity.</p>
+                    <p data-en="Discover the inventions that transformed transportation and continue to shape the way humanity moves." data-fr="Découvrez les inventions qui ont transformé les transports et continuent de façonner la mobilité humaine.">Discover the inventions that transformed transportation and continue to shape the way humanity moves.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Revolution -->
+        <section class="section signature-section">
+            <div class="container innovation-article">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="From Imagination to Reality" data-fr="De l'imagination à la réalité">From Imagination to Reality</span>
+                    <h2 data-en="The Engineering Revolution" data-fr="La révolution de l'ingénierie">The Engineering Revolution</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <p data-en="During the nineteenth century, inventors and engineers began exploring alternatives to horse-drawn transportation. Steam, electricity and internal combustion offered different possibilities for creating independently powered vehicles." data-fr="Au cours du XIXe siècle, les inventeurs et les ingénieurs ont commencé à explorer des alternatives aux véhicules hippomobiles. La vapeur, l'électricité et la combustion interne offraient différentes possibilités de créer des véhicules autonomes.">During the nineteenth century, inventors and engineers began exploring alternatives to horse-drawn transportation. Steam, electricity and internal combustion offered different possibilities for creating independently powered vehicles.</p>
+                <p data-en="Early automobiles were mechanically complex, expensive and often difficult to operate. Engineers gradually improved engine reliability, steering, braking, suspension and transmission systems, transforming experimental machines into practical means of transportation." data-fr="Les premières automobiles étaient mécaniquement complexes, coûteuses et souvent difficiles à conduire. Les ingénieurs ont progressivement amélioré la fiabilité des moteurs, la direction, le freinage, la suspension et les transmissions, transformant des machines expérimentales en moyens de transport pratiques.">Early automobiles were mechanically complex, expensive and often difficult to operate. Engineers gradually improved engine reliability, steering, braking, suspension and transmission systems, transforming experimental machines into practical means of transportation.</p>
+                <p data-en="Throughout the twentieth century, advances in manufacturing made automobiles more accessible. Mechanical innovation was increasingly accompanied by improvements in passenger comfort, safety, aerodynamics and energy efficiency." data-fr="Tout au long du XXe siècle, les progrès de la fabrication ont rendu les automobiles plus accessibles. Les innovations mécaniques se sont accompagnées d'améliorations du confort, de la sécurité, de l'aérodynamisme et de l'efficacité énergétique.">Throughout the twentieth century, advances in manufacturing made automobiles more accessible. Mechanical innovation was increasingly accompanied by improvements in passenger comfort, safety, aerodynamics and energy efficiency.</p>
+            </div>
+        </section>
+
+        <!-- Mechanical Innovations -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Transforming Transportation" data-fr="Transformer les transports">Transforming Transportation</span>
+                    <h2 data-en="Mechanical Milestones" data-fr="Les grandes avancées mécaniques">Mechanical Milestones</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="innovation-grid">
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-gears"></i>
+                        <h3 data-en="The Combustion Engine" data-fr="Le moteur à combustion">The Combustion Engine</h3>
+                        <p data-en="Advances in internal combustion enabled increasingly powerful and practical automobiles, transforming personal transportation." data-fr="Les progrès de la combustion interne ont permis de créer des automobiles plus puissantes et pratiques, transformant les déplacements individuels.">Advances in internal combustion enabled increasingly powerful and practical automobiles, transforming personal transportation.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-bolt"></i>
+                        <h3 data-en="The Electric Starter" data-fr="Le démarreur électrique">The Electric Starter</h3>
+                        <p data-en="Introduced commercially in the early twentieth century, electric starters reduced the need for manual engine cranking." data-fr="Commercialisés au début du XXe siècle, les démarreurs électriques ont réduit la nécessité de démarrer les moteurs à la manivelle.">Introduced commercially in the early twentieth century, electric starters reduced the need for manual engine cranking.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-gauge-high"></i>
+                        <h3 data-en="Automatic Transmission" data-fr="La transmission automatique">Automatic Transmission</h3>
+                        <p data-en="Automatic gear-changing systems simplified driving and made automobile operation more convenient." data-fr="Les systèmes de changement automatique des vitesses ont simplifié la conduite et amélioré le confort d'utilisation.">Automatic gear-changing systems simplified driving and made automobile operation more convenient.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-industry"></i>
+                        <h3 data-en="Mass Production" data-fr="La production de masse">Mass Production</h3>
+                        <p data-en="Standardized manufacturing and assembly lines increased production capacity and helped reduce vehicle costs." data-fr="La fabrication standardisée et les chaînes de montage ont augmenté la capacité de production et contribué à réduire le coût des véhicules.">Standardized manufacturing and assembly lines increased production capacity and helped reduce vehicle costs.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-car"></i>
+                        <h3 data-en="Advanced Suspension" data-fr="La suspension avancée">Advanced Suspension</h3>
+                        <p data-en="Improved suspension systems enhanced road stability, passenger comfort and vehicle handling." data-fr="Les systèmes de suspension améliorés ont renforcé la stabilité routière, le confort des passagers et la maniabilité des véhicules.">Improved suspension systems enhanced road stability, passenger comfort and vehicle handling.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-wind"></i>
+                        <h3 data-en="Aerodynamic Design" data-fr="La conception aérodynamique">Aerodynamic Design</h3>
+                        <p data-en="Scientific research into airflow helped engineers reduce drag and improve vehicle efficiency and performance." data-fr="Les recherches scientifiques sur l'écoulement de l'air ont aidé les ingénieurs à réduire la résistance et à améliorer l'efficacité et les performances des véhicules.">Scientific research into airflow helped engineers reduce drag and improve vehicle efficiency and performance.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety and Intelligence -->
+        <section class="section signature-section">
+            <div class="container innovation-article">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Protecting Human Life" data-fr="Protéger la vie humaine">Protecting Human Life</span>
+                    <h2 data-en="The Evolution of Automotive Safety" data-fr="L'évolution de la sécurité automobile">The Evolution of Automotive Safety</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <p data-en="As automobiles became faster and more widespread, protecting drivers, passengers and pedestrians became an increasingly important engineering responsibility. Safety belts, reinforced passenger compartments, energy-absorbing structures and airbags changed the philosophy of vehicle construction." data-fr="À mesure que les automobiles devenaient plus rapides et plus répandues, la protection des conducteurs, des passagers et des piétons est devenue une responsabilité majeure de l'ingénierie. Les ceintures de sécurité, les habitacles renforcés, les structures absorbant les chocs et les coussins gonflables ont transformé la philosophie de construction automobile.">As automobiles became faster and more widespread, protecting drivers, passengers and pedestrians became an increasingly important engineering responsibility. Safety belts, reinforced passenger compartments, energy-absorbing structures and airbags changed the philosophy of vehicle construction.</p>
+                <p data-en="Electronic systems later introduced new possibilities, including anti-lock braking, electronic stability control, collision warnings and automatic emergency braking. Modern sensors and cameras can assist drivers in recognizing potential hazards, although these technologies have limitations and do not eliminate the need for responsible driving." data-fr="Les systèmes électroniques ont ensuite introduit de nouvelles possibilités, notamment le freinage antiblocage, le contrôle électronique de stabilité, les alertes de collision et le freinage automatique d'urgence. Les capteurs et les caméras modernes peuvent aider les conducteurs à reconnaître les dangers potentiels, bien que ces technologies présentent des limites et ne remplacent pas une conduite responsable.">Electronic systems later introduced new possibilities, including anti-lock braking, electronic stability control, collision warnings and automatic emergency braking. Modern sensors and cameras can assist drivers in recognizing potential hazards, although these technologies have limitations and do not eliminate the need for responsible driving.</p>
+            </div>
+        </section>
+
+        <!-- Sustainable Mobility -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="A Changing World" data-fr="Un monde en transformation">A Changing World</span>
+                    <h2 data-en="The Future of Sustainable Mobility" data-fr="L'avenir de la mobilité durable">The Future of Sustainable Mobility</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Environmental challenges and technological discoveries are encouraging engineers to rethink how automobiles are powered, manufactured and operated." data-fr="Les défis environnementaux et les découvertes technologiques encouragent les ingénieurs à repenser la propulsion, la fabrication et l'utilisation des automobiles.">Environmental challenges and technological discoveries are encouraging engineers to rethink how automobiles are powered, manufactured and operated.</p>
+                </div>
+                <div class="innovation-grid">
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-charging-station"></i>
+                        <h3 data-en="Electric Vehicles" data-fr="Les véhicules électriques">Electric Vehicles</h3>
+                        <p data-en="Electric automobiles use battery-powered motors and produce no tailpipe emissions while driving. Their overall environmental impact depends partly on electricity generation and battery production." data-fr="Les automobiles électriques utilisent des moteurs alimentés par batterie et ne produisent aucune émission à l'échappement pendant la conduite. Leur impact environnemental global dépend notamment de la production d'électricité et des batteries.">Electric automobiles use battery-powered motors and produce no tailpipe emissions while driving. Their overall environmental impact depends partly on electricity generation and battery production.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-leaf"></i>
+                        <h3 data-en="Hybrid Technology" data-fr="La technologie hybride">Hybrid Technology</h3>
+                        <p data-en="Hybrid vehicles combine combustion engines with electric propulsion to improve energy efficiency under suitable driving conditions." data-fr="Les véhicules hybrides associent un moteur à combustion à une propulsion électrique afin d'améliorer l'efficacité énergétique dans des conditions de conduite appropriées.">Hybrid vehicles combine combustion engines with electric propulsion to improve energy efficiency under suitable driving conditions.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-solar-panel"></i>
+                        <h3 data-en="Solar Energy" data-fr="L'énergie solaire">Solar Energy</h3>
+                        <p data-en="Experimental solar vehicles and integrated photovoltaic panels explore the possibility of using sunlight as a supplementary or primary energy source under suitable conditions." data-fr="Les véhicules solaires expérimentaux et les panneaux photovoltaïques intégrés explorent la possibilité d'utiliser la lumière du soleil comme source d'énergie complémentaire ou principale dans des conditions appropriées.">Experimental solar vehicles and integrated photovoltaic panels explore the possibility of using sunlight as a supplementary or primary energy source under suitable conditions.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-atom"></i>
+                        <h3 data-en="Hydrogen Technology" data-fr="La technologie à hydrogène">Hydrogen Technology</h3>
+                        <p data-en="Hydrogen fuel cells generate electricity through an electrochemical process. Their wider adoption depends on infrastructure, production methods and cost." data-fr="Les piles à combustible à hydrogène produisent de l'électricité grâce à un processus électrochimique. Leur adoption dépend des infrastructures, des méthodes de production et des coûts.">Hydrogen fuel cells generate electricity through an electrochemical process. Their wider adoption depends on infrastructure, production methods and cost.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-microchip"></i>
+                        <h3 data-en="Intelligent Systems" data-fr="Les systèmes intelligents">Intelligent Systems</h3>
+                        <p data-en="Digital sensors, software and artificial intelligence support navigation, driver assistance and research into increasingly automated transportation." data-fr="Les capteurs numériques, les logiciels et l'intelligence artificielle soutiennent la navigation, l'assistance à la conduite et la recherche sur les transports de plus en plus automatisés.">Digital sensors, software and artificial intelligence support navigation, driver assistance and research into increasingly automated transportation.</p>
+                    </article>
+                    <article class="innovation-card">
+                        <i class="fa-solid fa-recycle"></i>
+                        <h3 data-en="Advanced Materials" data-fr="Les matériaux avancés">Advanced Materials</h3>
+                        <p data-en="Lightweight alloys, composite materials and recyclable components offer opportunities to improve efficiency and reduce material consumption." data-fr="Les alliages légers, les matériaux composites et les composants recyclables offrent des possibilités d'améliorer l'efficacité et de réduire la consommation de matériaux.">Lightweight alloys, composite materials and recyclable components offer opportunities to improve efficiency and reduce material consumption.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Original Futuristic Concept -->
+        <section class="section signature-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Beyond Conventional Engineering" data-fr="Au-delà de l'ingénierie conventionnelle">Beyond Conventional Engineering</span>
+                    <h2 data-en="Intelligent Adaptive Technology" data-fr="La technologie adaptative intelligente">Intelligent Adaptive Technology</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="What if the exterior of an automobile could respond intelligently to its environment?" data-fr="Et si l'extérieur d'une automobile pouvait réagir intelligemment à son environnement ?">What if the exterior of an automobile could respond intelligently to its environment?</p>
+                </div>
+                <div class="concept-exhibition">
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/2045-crystal-vision-solar-mode.png" data-caption-en="Crystal Vision 2045 — an imagined automobile with adaptive solar protection." data-caption-fr="Vision de Cristal 2045 — une automobile imaginaire dotée d'une protection solaire adaptative.">
+                            <img src="images/2045-crystal-vision-solar-mode.png" alt="Crystal Vision 2045 Solar Protection Mode" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year" data-en="Exclusive Concept — 2045" data-fr="Concept exclusif — 2045">Exclusive Concept — 2045</span>
+                            <h3 data-en="Crystal Vision 2045 — Solar Protection Mode" data-fr="Vision de Cristal 2045 — Mode de protection solaire">Crystal Vision 2045 — Solar Protection Mode</h3>
+                            <div class="decorative-line"></div>
+                            <p data-en="Inspired by photochromic technology, this original artistic concept imagines a transparent automobile exterior that darkens under direct sunlight. Its transformation envisions greater passenger privacy, comfort and solar protection while preserving its distinctive golden details." data-fr="Inspiré de la technologie photochromique, ce concept artistique original imagine une carrosserie transparente qui s'assombrit sous la lumière directe du soleil. Cette transformation envisage davantage d'intimité, de confort et de protection solaire pour les passagers, tout en préservant ses détails dorés distinctifs.">Inspired by photochromic technology, this original artistic concept imagines a transparent automobile exterior that darkens under direct sunlight. Its transformation envisions greater passenger privacy, comfort and solar protection while preserving its distinctive golden details.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="section-action">
+                    <p data-en="This creation is a fictional artistic vision, not a manufactured automobile or a validated engineering prototype." data-fr="Cette création est une vision artistique fictive, et non une automobile commercialisée ou un prototype d'ingénierie validé.">This creation is a fictional artistic vision, not a manufactured automobile or a validated engineering prototype.</p>
+                    <a href="gallery.html#future-collection" class="btn btn-primary" data-en="Discover Our Future Collection" data-fr="Découvrez notre collection du futur">Discover Our Future Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="section closing-section">
+            <div class="container section-heading">
+                <span class="eyebrow" data-en="Innovation Never Ends" data-fr="L'innovation ne s'arrête jamais">Innovation Never Ends</span>
+                <h2 data-en="Tomorrow Begins with Imagination" data-fr="Demain commence avec l'imagination">Tomorrow Begins with Imagination</h2>
+                <div class="decorative-line"></div>
+                <p data-en="Every generation inherits the discoveries of the past and the responsibility to imagine a better future. The automobile remains an extraordinary expression of humanity's ability to invent, adapt and evolve." data-fr="Chaque génération hérite des découvertes du passé et de la responsabilité d'imaginer un avenir meilleur. L'automobile demeure une expression extraordinaire de la capacité humaine à inventer, à s'adapter et à évoluer.">Every generation inherits the discoveries of the past and the responsibility to imagine a better future. The automobile remains an extraordinary expression of humanity's ability to invent, adapt and evolve.</p>
+                <a href="legendary.html" class="btn btn-primary" data-en="Discover Legendary Cars" data-fr="Découvrez les voitures légendaires">Discover Legendary Cars</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="A Century of Automotive Excellence" data-fr="Un siècle d'excellence automobile">A Century of Automotive Excellence</p>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="gallery.html#future-collection" data-en="Future Concepts" data-fr="Concepts futuristes">Future Concepts</a>
+                <a href="about.html" data-en="About" data-fr="À propos">About</a>
+                <a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational and creative portfolio project. Historical illustrations are artistic interpretations. Future concepts are fictional. No affiliation with automobile manufacturers is implied." data-fr="Un projet de portfolio éducatif et créatif indépendant. Les illustrations historiques sont des interprétations artistiques. Les concepts futuristes sont fictifs. Aucune affiliation avec les constructeurs automobiles n'est sous-entendue.">An independent educational and creative portfolio project. Historical illustrations are artistic interpretations. Future concepts are fictional. No affiliation with automobile manufacturers is implied.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <figure class="lightbox-content">
+            <img id="lightboxImage" src="images/innovation-banner.png" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</body>
+</html>

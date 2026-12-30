@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the vision, mission and creative philosophy behind Journey Through Time, an independent virtual automobile museum.">
+    <title>Journey Through Time | About</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/app.js" defer></script>
+    <style>
+        .about-page .hero {
+            height: auto;
+            min-height: 0;
+        }
+
+        .about-page .hero-image-button {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .about-page .hero-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .about-signature {
+            background: #A54B24;
+            color: #FFF9EF;
+            border-top: 1px solid #D4AF70;
+            border-bottom: 1px solid #D4AF70;
+        }
+
+        .about-signature .section-heading h2,
+        .about-signature .eyebrow {
+            color: #F5D69B;
+        }
+
+        .about-signature .section-heading p,
+        .about-signature .about-story p {
+            color: #FFF9EF;
+        }
+
+        .about-story {
+            max-width: 1050px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.08rem;
+            line-height: 1.9;
+        }
+
+        .about-story p {
+            margin-bottom: 22px;
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .about-value {
+            padding: 35px 25px;
+            background: #FFF9EF;
+            color: #352218;
+            border: 1px solid #D4AF70;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .about-value i {
+            font-size: 2.5rem;
+            color: #A54B24;
+            margin-bottom: 20px;
+            transition: transform 0.35s ease;
+        }
+
+        .about-value h3 {
+            color: #A54B24;
+            margin-bottom: 15px;
+        }
+
+        .about-value p {
+            color: #352218;
+            line-height: 1.8;
+        }
+
+        .about-value:nth-child(even) {
+            background: #A54B24;
+        }
+
+        .about-value:nth-child(even) h3,
+        .about-value:nth-child(even) i {
+            color: #F5D69B;
+        }
+
+        .about-value:nth-child(even) p {
+            color: #FFF9EF;
+        }
+
+        .about-emblem {
+            max-width: 260px;
+            margin: 0 auto 35px;
+        }
+
+        .about-emblem img {
+            display: block;
+            width: 100%;
+            border: 2px solid #D4AF70;
+            border-radius: 8px;
+            box-shadow: 0 8px 25px rgba(53, 34, 24, 0.2);
+        }
+
+        .about-quotation {
+            max-width: 950px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .about-quotation i {
+            color: #F5D69B;
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+        }
+
+        .about-quotation blockquote {
+            color: #F5D69B;
+            font-family: Georgia, serif;
+            font-size: clamp(1.6rem, 3vw, 2.5rem);
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .about-note {
+            max-width: 950px;
+            margin: 30px auto 0;
+            padding: 25px;
+            border: 1px solid #D4AF70;
+            background: #F1E5D2;
+            color: #352218;
+            border-radius: 8px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        @media (hover: hover) {
+            .about-value:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 15px 30px rgba(53, 34, 24, 0.25);
+            }
+
+            .about-value:hover i {
+                transform: scale(1.15);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .about-values {
+                grid-template-columns: 1fr;
+            }
+
+            .about-emblem {
+                max-width: 200px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .about-value,
+            .about-value i {
+                transition: none;
+            }
+
+            .about-value:hover,
+            .about-value:hover i {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="about-page">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" class="active" aria-current="page" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button type="button" class="language-button" data-lang="en">EN</button>
+                <span>|</span>
+                <button type="button" class="language-button" data-lang="fr">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Banner -->
+        <section class="hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/about-banner.png" data-caption-en="Journey Through Time — a celebration of automotive heritage, creativity and imagination." data-caption-fr="Voyage à travers le temps — une célébration du patrimoine automobile, de la créativité et de l'imagination.">
+                <img class="hero-image" src="images/about-banner.png" alt="Journey Through Time virtual automobile museum">
+            </button>
+            <button type="button" class="hero-expand lightbox-trigger" aria-label="Enlarge banner" data-image="images/about-banner.png" data-caption-en="Journey Through Time — a celebration of automotive heritage, creativity and imagination." data-caption-fr="Voyage à travers le temps — une célébration du patrimoine automobile, de la créativité et de l'imagination.">
+                <i class="fa-solid fa-expand"></i>
+            </button>
+        </section>
+
+        <!-- Our Identity -->
+        <section class="section welcome-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Story Behind the Experience" data-fr="L'histoire derrière l'expérience">The Story Behind the Experience</span>
+                    <h2 data-en="More Than a Journey Through Time" data-fr="Bien plus qu'un voyage à travers le temps">More Than a Journey Through Time</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="about-emblem">
+                    <button type="button" class="image-button lightbox-trigger" data-image="images/logo.png" data-caption-en="The official emblem of Journey Through Time." data-caption-fr="L'emblème officiel de Voyage à travers le temps.">
+                        <img src="images/logo.png" alt="Journey Through Time emblem" loading="lazy">
+                        <span class="image-expand"><i class="fa-solid fa-expand"></i></span>
+                    </button>
+                </div>
+                <div class="about-story">
+                    <p data-en="Journey Through Time is an independent virtual automobile museum created to celebrate the remarkable evolution of automotive design, engineering and human imagination. It brings together the heritage of the past, the achievements of the present and the creative possibilities of the future." data-fr="Voyage à travers le temps est un musée automobile virtuel indépendant créé pour célébrer l'évolution remarquable du design automobile, de l'ingénierie et de l'imagination humaine. Il réunit le patrimoine du passé, les réalisations du présent et les possibilités créatives de l'avenir.">Journey Through Time is an independent virtual automobile museum created to celebrate the remarkable evolution of automotive design, engineering and human imagination. It brings together the heritage of the past, the achievements of the present and the creative possibilities of the future.</p>
+                    <p data-en="Designed as an immersive bilingual digital experience, this project invites visitors to explore the automobile not simply as a means of transportation, but as an extraordinary expression of creativity, craftsmanship, culture and technological progress." data-fr="Conçu comme une expérience numérique bilingue immersive, ce projet invite les visiteurs à découvrir l'automobile non seulement comme un moyen de transport, mais aussi comme une expression extraordinaire de la créativité, du savoir-faire, de la culture et du progrès technologique.">Designed as an immersive bilingual digital experience, this project invites visitors to explore the automobile not simply as a means of transportation, but as an extraordinary expression of creativity, craftsmanship, culture and technological progress.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Mission -->
+        <section class="section about-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Our Purpose" data-fr="Notre raison d'être">Our Purpose</span>
+                    <h2 data-en="Preserving the Past. Inspiring the Future." data-fr="Préserver le passé. Inspirer l'avenir.">Preserving the Past. Inspiring the Future.</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="about-story">
+                    <p data-en="Our mission is to make automotive heritage engaging and accessible through an elegant digital exhibition. By presenting historical milestones, artistic illustrations and technological developments, we encourage curiosity and appreciation for the generations of inventors, designers and engineers who shaped personal transportation." data-fr="Notre mission est de rendre le patrimoine automobile captivant et accessible grâce à une exposition numérique élégante. En présentant des jalons historiques, des illustrations artistiques et des avancées technologiques, nous encourageons la curiosité et l'appréciation des générations d'inventeurs, de designers et d'ingénieurs qui ont façonné le transport individuel.">Our mission is to make automotive heritage engaging and accessible through an elegant digital exhibition. By presenting historical milestones, artistic illustrations and technological developments, we encourage curiosity and appreciation for the generations of inventors, designers and engineers who shaped personal transportation.</p>
+                    <p data-en="We believe that understanding the achievements and challenges of yesterday can inspire the innovations of tomorrow. Every generation has contributed something meaningful to the continuing story of mobility." data-fr="Nous croyons que la compréhension des réalisations et des défis d'hier peut inspirer les innovations de demain. Chaque génération a apporté une contribution significative à l'histoire continue de la mobilité.">We believe that understanding the achievements and challenges of yesterday can inspire the innovations of tomorrow. Every generation has contributed something meaningful to the continuing story of mobility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Values -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Foundations of Our Identity" data-fr="Les fondements de notre identité">The Foundations of Our Identity</span>
+                    <h2 data-en="What Defines Us" data-fr="Ce qui nous définit">What Defines Us</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="about-values">
+                    <article class="about-value">
+                        <i class="fa-solid fa-landmark"></i>
+                        <h3 data-en="Heritage" data-fr="Patrimoine">Heritage</h3>
+                        <p data-en="Honoring the remarkable achievements and historical milestones that shaped the automobile." data-fr="Honorer les réalisations remarquables et les jalons historiques qui ont façonné l'automobile.">Honoring the remarkable achievements and historical milestones that shaped the automobile.</p>
+                    </article>
+                    <article class="about-value">
+                        <i class="fa-solid fa-gem"></i>
+                        <h3 data-en="Craftsmanship" data-fr="Savoir-faire">Craftsmanship</h3>
+                        <p data-en="Celebrating precision, elegance and the artistic dedication behind extraordinary automotive creations." data-fr="Célébrer la précision, l'élégance et le dévouement artistique derrière les créations automobiles extraordinaires.">Celebrating precision, elegance and the artistic dedication behind extraordinary automotive creations.</p>
+                    </article>
+                    <article class="about-value">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3 data-en="Innovation" data-fr="Innovation">Innovation</h3>
+                        <p data-en="Recognizing the ingenuity and technological progress that continually redefine mobility." data-fr="Reconnaître l'ingéniosité et le progrès technologique qui redéfinissent continuellement la mobilité.">Recognizing the ingenuity and technological progress that continually redefine mobility.</p>
+                    </article>
+                    <article class="about-value">
+                        <i class="fa-solid fa-book-open"></i>
+                        <h3 data-en="Education" data-fr="Éducation">Education</h3>
+                        <p data-en="Encouraging discovery and learning through an engaging exploration of automotive evolution." data-fr="Encourager la découverte et l'apprentissage grâce à une exploration captivante de l'évolution automobile.">Encouraging discovery and learning through an engaging exploration of automotive evolution.</p>
+                    </article>
+                    <article class="about-value">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3 data-en="Accessibility" data-fr="Accessibilité">Accessibility</h3>
+                        <p data-en="Welcoming visitors through a responsive digital experience available in English and French." data-fr="Accueillir les visiteurs grâce à une expérience numérique adaptative disponible en anglais et en français.">Welcoming visitors through a responsive digital experience available in English and French.</p>
+                    </article>
+                    <article class="about-value">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <h3 data-en="Imagination" data-fr="Imagination">Imagination</h3>
+                        <p data-en="Exploring creative possibilities beyond the boundaries of conventional automotive design." data-fr="Explorer les possibilités créatives au-delà des frontières du design automobile conventionnel.">Exploring creative possibilities beyond the boundaries of conventional automotive design.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Philosophy -->
+        <section class="section about-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Our Creative Philosophy" data-fr="Notre philosophie créative">Our Creative Philosophy</span>
+                    <h2 data-en="Where History Meets Imagination" data-fr="Là où l'histoire rencontre l'imagination">Where History Meets Imagination</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="about-quotation">
+                    <i class="fa-solid fa-quote-left"></i>
+                    <blockquote data-en="The past gives us knowledge. The present gives us possibilities. Imagination gives us the future." data-fr="Le passé nous apporte la connaissance. Le présent nous offre des possibilités. L'imagination nous donne l'avenir.">The past gives us knowledge. The present gives us possibilities. Imagination gives us the future.</blockquote>
+                </div>
+                <div class="about-story">
+                    <p data-en="Our fictional crystal automobile collection represents the freedom to imagine what does not yet exist. Crystal Vision 2045 and Crystal Velocity 3000 are artistic explorations of futuristic elegance, unconventional materials and the limitless possibilities of creative design." data-fr="Notre collection fictive d'automobiles en cristal représente la liberté d'imaginer ce qui n'existe pas encore. Vision de Cristal 2045 et Vitesse de Cristal 3000 sont des explorations artistiques de l'élégance futuriste, des matériaux non conventionnels et des possibilités illimitées du design créatif.">Our fictional crystal automobile collection represents the freedom to imagine what does not yet exist. Crystal Vision 2045 and Crystal Velocity 3000 are artistic explorations of futuristic elegance, unconventional materials and the limitless possibilities of creative design.</p>
+                    <p data-en="The imagined adaptive solar mode of Crystal Vision introduces another dimension to this creative exploration: a transparent automobile envisioned with a darkened exterior in direct sunlight. These ideas are fictional design concepts, not claims of existing engineering capabilities." data-fr="Le mode solaire adaptatif imaginé pour Vision de Cristal introduit une autre dimension à cette exploration créative : une automobile transparente dont l'extérieur s'assombrit sous la lumière directe du soleil. Ces idées sont des concepts de design fictifs et non des affirmations de capacités techniques existantes.">The imagined adaptive solar mode of Crystal Vision introduces another dimension to this creative exploration: a transparent automobile envisioned with a darkened exterior in direct sunlight. These ideas are fictional design concepts, not claims of existing engineering capabilities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Digital Experience -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="An Exhibition Without Borders" data-fr="Une exposition sans frontières">An Exhibition Without Borders</span>
+                    <h2 data-en="A Museum Beyond Physical Walls" data-fr="Un musée au-delà des murs">A Museum Beyond Physical Walls</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="about-story">
+                    <p data-en="Journey Through Time was conceived as a digital destination where visitors can explore automotive heritage at their own pace, from wherever they are. Its bilingual presentation, interactive galleries and responsive design bring together visual storytelling and modern web development." data-fr="Voyage à travers le temps a été conçu comme une destination numérique où les visiteurs peuvent explorer le patrimoine automobile à leur propre rythme, où qu'ils soient. Sa présentation bilingue, ses galeries interactives et son design adaptatif réunissent la narration visuelle et le développement web moderne.">Journey Through Time was conceived as a digital destination where visitors can explore automotive heritage at their own pace, from wherever they are. Its bilingual presentation, interactive galleries and responsive design bring together visual storytelling and modern web development.</p>
+                    <p data-en="Every section contributes to a different aspect of the experience, from historical discovery and chronological evolution to legendary automobiles, technological innovation and imaginative exhibitions of the future." data-fr="Chaque section contribue à un aspect différent de l'expérience, de la découverte historique et de l'évolution chronologique aux voitures légendaires, à l'innovation technologique et aux expositions imaginaires du futur.">Every section contributes to a different aspect of the experience, from historical discovery and chronological evolution to legendary automobiles, technological innovation and imaginative exhibitions of the future.</p>
+                </div>
+                <div class="about-note">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p data-en="Journey Through Time is an independent educational web development portfolio project, not a physical museum or commercial automobile dealership. Historical automobile images are artistic interpretations, and futuristic vehicles are fictional concepts. This project is not affiliated with any automobile manufacturer." data-fr="Voyage à travers le temps est un projet indépendant de portfolio éducatif en développement web, et non un musée physique ou un concessionnaire automobile. Les images historiques sont des interprétations artistiques et les véhicules futuristes sont des concepts fictifs. Ce projet n'est affilié à aucun constructeur automobile.">Journey Through Time is an independent educational web development portfolio project, not a physical museum or commercial automobile dealership. Historical automobile images are artistic interpretations, and futuristic vehicles are fictional concepts. This project is not affiliated with any automobile manufacturer.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Signature -->
+        <section class="section about-signature">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="The Journey Continues" data-fr="Le voyage se poursuit">The Journey Continues</span>
+                    <h2 data-en="Yesterday's Dreams. Tomorrow's Possibilities." data-fr="Les rêves d'hier. Les possibilités de demain.">Yesterday's Dreams. Tomorrow's Possibilities.</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Thank you for sharing this extraordinary journey through automotive heritage, creativity and imagination." data-fr="Merci de partager ce voyage extraordinaire à travers le patrimoine automobile, la créativité et l'imagination.">Thank you for sharing this extraordinary journey through automotive heritage, creativity and imagination.</p>
+                    <a href="gallery.html" class="btn btn-primary" data-en="Discover Our Exhibition" data-fr="Découvrez notre exposition">Discover Our Exhibition</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="A celebration of automotive history, craftsmanship and imagination." data-fr="Une célébration de l'histoire automobile, du savoir-faire et de l'imagination.">A celebration of automotive history, craftsmanship and imagination.</p>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="innovation.html">Innovation</a>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="about.html" data-en="About" data-fr="À propos">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational portfolio project. Automobile illustrations are artistic interpretations. Future vehicles are fictional concepts. No affiliation with automobile manufacturers." data-fr="Un projet de portfolio éducatif indépendant. Les illustrations automobiles sont des interprétations artistiques. Les véhicules du futur sont des concepts fictifs. Aucune affiliation avec les constructeurs automobiles.">An independent educational portfolio project. Automobile illustrations are artistic interpretations. Future vehicles are fictional concepts. No affiliation with automobile manufacturers.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" id="lightboxPrev" class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <figure class="lightbox-content">
+            <img id="lightboxImage" src="images/logo.png" alt="Enlarged exhibition image">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" id="lightboxNext" class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</body>
+</html>

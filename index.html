@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Journey Through Time — Explore the evolution of the automobile, from its earliest beginnings to our vision of the future.">
+    <title>Journey Through Time | Home</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active" aria-current="page" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="language-switcher" aria-label="Select language">
+                <button type="button" class="language-button active" data-lang="en" aria-pressed="true">EN</button>
+                <span>|</span>
+                <button type="button" class="language-button" data-lang="fr" aria-pressed="false">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Home Banner -->
+        <section class="hero home-hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/home-banner.png" data-caption-en="Journey Through Time — A celebration of automotive evolution." data-caption-fr="Voyage à travers le temps — Une célébration de l'évolution automobile." aria-label="Enlarge home banner">
+                <img src="images/home-banner.png" alt="A journey through automotive history" class="hero-image" fetchpriority="high">
+            </button>
+
+            <div class="hero-overlay"></div>
+
+            
+            <button type="button" class="hero-expand lightbox-trigger" data-image="images/home-banner.png" data-caption-en="Journey Through Time — A celebration of automotive evolution." data-caption-fr="Voyage à travers le temps — Une célébration de l'évolution automobile." aria-label="View full banner">
+                <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </button>
+        </section>
+            <div class="hero-content">
+            <div class="hero-buttons">
+             <a href="decades.html" class="btn btn-primary" data-en="Explore the Decades" data-fr="Explorer les décennies">Explore the Decades</a>
+             <a href="gallery.html" class="btn btn-primary" data-en="Discover the Collection" data-fr="Découvrir la collection">Discover the Collection</a>
+                </div>
+            </div>
+
+        <!-- Welcome Section -->
+        <section class="section welcome-section">
+            <div class="container section-heading">
+                <span class="eyebrow" data-en="Welcome to Our Collection" data-fr="Bienvenue dans notre collection">Welcome to Our Collection</span>
+                <h2 data-en="More Than a Century of Automotive Excellence" data-fr="Plus d'un siècle d'excellence automobile">More Than a Century of Automotive Excellence</h2>
+                <div class="decorative-line"></div>
+                <p data-en="Every automobile tells a story. From the earliest motorized carriages to the extraordinary luxury vehicles of today, Journey Through Time celebrates the imagination, craftsmanship and innovation that transformed the way humanity travels." data-fr="Chaque automobile raconte une histoire. Des premières voitures motorisées aux extraordinaires véhicules de luxe d'aujourd'hui, Voyage à travers le temps célèbre l'imagination, le savoir-faire et l'innovation qui ont transformé notre façon de voyager.">Every automobile tells a story. From the earliest motorized carriages to the extraordinary luxury vehicles of today, Journey Through Time celebrates the imagination, craftsmanship and innovation that transformed the way humanity travels.</p>
+                <p data-en="Discover remarkable automobiles across generations and explore an imagined future where creativity knows no boundaries." data-fr="Découvrez des automobiles remarquables à travers les générations et explorez un avenir imaginé où la créativité ne connaît aucune limite.">Discover remarkable automobiles across generations and explore an imagined future where creativity knows no boundaries.</p>
+            </div>
+        </section>
+
+        <!-- Automotive Evolution -->
+        <section class="section signature-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="An Extraordinary Evolution" data-fr="Une évolution extraordinaire">An Extraordinary Evolution</span>
+                    <h2 data-en="From 1886 to 2027" data-fr="De 1886 à 2027">From 1886 to 2027</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Generations of invention, transformation and timeless design." data-fr="Des générations d'invention, de transformation et de design intemporel.">Generations of invention, transformation and timeless design.</p>
+                </div>
+
+                <div class="era-grid">
+                    <article class="era-card">
+                        <i class="fa-solid fa-gears" aria-hidden="true"></i>
+                        <span class="era-years">1880–1919</span>
+                        <h3 data-en="The Pioneers" data-fr="Les pionniers">The Pioneers</h3>
+                        <p data-en="The birth of the automobile and the beginning of a new era of transportation." data-fr="La naissance de l'automobile et le début d'une nouvelle ère du transport.">The birth of the automobile and the beginning of a new era of transportation.</p>
+                    </article>
+
+                    <article class="era-card">
+                        <i class="fa-solid fa-gem" aria-hidden="true"></i>
+                        <span class="era-years">1920–1939</span>
+                        <h3 data-en="Timeless Elegance" data-fr="L'élégance intemporelle">Timeless Elegance</h3>
+                        <p data-en="An age of craftsmanship, distinctive silhouettes and refined luxury." data-fr="Une époque de savoir-faire, de silhouettes distinctives et de luxe raffiné.">An age of craftsmanship, distinctive silhouettes and refined luxury.</p>
+                    </article>
+
+                    <article class="era-card">
+                        <i class="fa-solid fa-car-side" aria-hidden="true"></i>
+                        <span class="era-years">1940–1959</span>
+                        <h3 data-en="The Postwar Era" data-fr="L'après-guerre">The Postwar Era</h3>
+                        <p data-en="Classic curves, chrome details and a renewed spirit of freedom." data-fr="Des courbes classiques, des détails chromés et un nouvel esprit de liberté.">Classic curves, chrome details and a renewed spirit of freedom.</p>
+                    </article>
+
+                    <article class="era-card">
+                        <i class="fa-solid fa-gauge-high" aria-hidden="true"></i>
+                        <span class="era-years">1960–1979</span>
+                        <h3 data-en="Power and Performance" data-fr="Puissance et performance">Power and Performance</h3>
+                        <p data-en="Bold styling, legendary sports cars and the pursuit of performance." data-fr="Des lignes audacieuses, des voitures sportives légendaires et la recherche de performance.">Bold styling, legendary sports cars and the pursuit of performance.</p>
+                    </article>
+
+                    <article class="era-card">
+                        <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                        <span class="era-years">1980–1999</span>
+                        <h3 data-en="The Modern Revolution" data-fr="La révolution moderne">The Modern Revolution</h3>
+                        <p data-en="Advanced engineering, electronic systems and changing automotive design." data-fr="Une ingénierie avancée, des systèmes électroniques et un design automobile en pleine évolution.">Advanced engineering, electronic systems and changing automotive design.</p>
+                    </article>
+
+                    <article class="era-card">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <span class="era-years">2000–2027</span>
+                        <h3 data-en="The New Millennium" data-fr="Le nouveau millénaire">The New Millennium</h3>
+                        <p data-en="Contemporary luxury, electrification and intelligent automotive technology." data-fr="Le luxe contemporain, l'électrification et les technologies automobiles intelligentes.">Contemporary luxury, electrification and intelligent automotive technology.</p>
+                    </article>
+                </div>
+
+                <div class="section-action">
+                    <a href="decades.html" class="btn btn-primary" data-en="Travel Through the Decades" data-fr="Voyager à travers les décennies">Travel Through the Decades</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Automobiles -->
+        <section class="section collection-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Selected Automobiles" data-fr="Automobiles sélectionnées">Selected Automobiles</span>
+                    <h2 data-en="Icons Across Generations" data-fr="Des icônes à travers les générations">Icons Across Generations</h2>
+                    <div class="decorative-line"></div>
+                </div>
+
+                <div class="collection-grid">
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1886-benz-patent-motorwagen.png" data-caption-en="1886 Benz Patent-Motorwagen — A pioneering automobile." data-caption-fr="Benz Patent-Motorwagen de 1886 — Une automobile pionnière.">
+                            <img src="images/1886-benz-patent-motorwagen.png" alt="1886 Benz Patent-Motorwagen" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1886</span>
+                            <h3>Benz Patent-Motorwagen</h3>
+                            <p data-en="A pioneering creation that helped establish the foundations of the modern automobile." data-fr="Une création pionnière qui a contribué à établir les fondements de l'automobile moderne.">A pioneering creation that helped establish the foundations of the modern automobile.</p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1946-plymouth-special-deluxe.png" data-caption-en="1946 Plymouth Special Deluxe — Classic American automotive design." data-caption-fr="Plymouth Special Deluxe de 1946 — Le design automobile américain classique.">
+                            <img src="images/1946-plymouth-special-deluxe.png" alt="Navy blue 1946 Plymouth Special Deluxe" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1946</span>
+                            <h3>Plymouth Special Deluxe</h3>
+                            <p data-en="A celebration of postwar American styling, distinguished by rounded curves and elegant chrome detailing." data-fr="Une célébration du style américain d'après-guerre, caractérisée par des courbes arrondies et d'élégants détails chromés.">A celebration of postwar American styling, distinguished by rounded curves and elegant chrome detailing.</p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/1948-plymouth-convertible.png" data-caption-en="1948 Plymouth Convertible — Open-air elegance." data-caption-fr="Plymouth Cabriolet de 1948 — L'élégance à ciel ouvert.">
+                            <img src="images/1948-plymouth-convertible.png" alt="Burgundy 1948 Plymouth Convertible" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year">1948</span>
+                            <h3>Plymouth Convertible</h3>
+                            <p data-en="An enduring expression of freedom, sophistication and classic open-air motoring." data-fr="Une expression durable de liberté, de sophistication et de conduite classique à ciel ouvert.">An enduring expression of freedom, sophistication and classic open-air motoring.</p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/mercedes-maybach-s-class.png" data-caption-en="Mercedes-Maybach S-Class — Contemporary automotive refinement." data-caption-fr="Mercedes-Maybach Classe S — Le raffinement automobile contemporain.">
+                            <img src="images/mercedes-maybach-s-class.png" alt="Pale gray Mercedes-Maybach S-Class" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year" data-en="Modern Luxury" data-fr="Luxe moderne">Modern Luxury</span>
+                            <h3>Mercedes-Maybach S-Class</h3>
+                            <p data-en="A contemporary interpretation of automotive prestige, comfort and sophisticated craftsmanship." data-fr="Une interprétation contemporaine du prestige automobile, du confort et du savoir-faire raffiné.">A contemporary interpretation of automotive prestige, comfort and sophisticated craftsmanship.</p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/bmw-7-series-black.png" data-caption-en="Lexus LS 500 — Japanese luxury and contemporary elegance." data-caption-fr="Lexus LS 500 — Le luxe japonais et l'élégance contemporaine.">
+                            <img src="images/lexus-ls500.png" alt="Pale gray Lexus LS 500" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year" data-en="Modern Luxury" data-fr="Luxe moderne">Modern Luxury</span>
+                            <h3>Lexus LS 500</h3>
+                            <p data-en="A refined balance of Japanese craftsmanship, distinctive design and contemporary comfort." data-fr="Un équilibre raffiné entre savoir-faire japonais, design distinctif et confort contemporain.">A refined balance of Japanese craftsmanship, distinctive design and contemporary comfort.</p>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <button type="button" class="image-button lightbox-trigger" data-image="images/bmw-7-series-black.png" data-caption-en="BMW 7 Series — Luxury and engineering in harmony." data-caption-fr="BMW Série 7 — Le luxe et l'ingénierie en harmonie.">
+                            <img src="images/bmw-7-series-black.png" alt="Black BMW 7 Series" loading="lazy">
+                            <span class="image-expand"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+                        </button>
+                        <div class="car-card-content">
+                            <span class="car-year" data-en="Modern Luxury" data-fr="Luxe moderne">Modern Luxury</span>
+                            <h3>BMW 7 Series</h3>
+                            <p data-en="An expression of German engineering, executive luxury and distinctive automotive presence." data-fr="Une expression de l'ingénierie allemande, du luxe haut de gamme et d'une présence automobile distinctive.">An expression of German engineering, executive luxury and distinctive automotive presence.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="section-action">
+                    <a href="gallery.html" class="btn btn-primary" data-en="Explore the Gallery" data-fr="Explorer la galerie">Explore the Gallery</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Collection Introduction -->
+        <section class="section future-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Our Signature Concepts" data-fr="Nos concepts signature">Our Signature Concepts</span>
+                    <h2 data-en="A Glimpse into the Future" data-fr="Un regard vers l'avenir">A Glimpse into the Future</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="Beyond the boundaries of automotive history lies a world of imagination. Discover Crystal Vision 2045 and Crystal Velocity 3000, two original fictional concept automobiles featuring transparent bodywork, visible mechanical artistry and spectacular wing-inspired doors." data-fr="Au-delà des frontières de l'histoire automobile se trouve un monde d'imagination. Découvrez Crystal Vision 2045 et Crystal Velocity 3000, deux concepts automobiles fictifs originaux dotés de carrosseries transparentes, d'une mécanique apparente et de portes spectaculaires inspirées des ailes.">Beyond the boundaries of automotive history lies a world of imagination. Discover Crystal Vision 2045 and Crystal Velocity 3000, two original fictional concept automobiles featuring transparent bodywork, visible mechanical artistry and spectacular wing-inspired doors.</p>
+                </div>
+
+                <div class="section-action">
+                    <a href="gallery.html#future-collection" class="btn btn-primary" data-en="Discover Our Future Concepts" data-fr="Découvrir nos concepts futuristes">Discover Our Future Concepts</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="section closing-section">
+            <div class="container section-heading">
+                <h2 data-en="The Journey Never Ends" data-fr="Le voyage ne s'arrête jamais">The Journey Never Ends</h2>
+                <div class="decorative-line"></div>
+                <p data-en="The automobile is more than a means of transportation. It is a reflection of human imagination, ambition and the desire to move forward." data-fr="L'automobile est bien plus qu'un moyen de transport. Elle reflète l'imagination humaine, l'ambition et le désir d'aller de l'avant.">The automobile is more than a means of transportation. It is a reflection of human imagination, ambition and the desire to move forward.</p>
+                <a href="about.html" class="btn btn-primary" data-en="Discover Our Story" data-fr="Découvrir notre histoire">Discover Our Story</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo" loading="lazy">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="Celebrating automotive history, elegance and imagination." data-fr="Célébrer l'histoire automobile, l'élégance et l'imagination.">Celebrating automotive history, elegance and imagination.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+                <a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a>
+            </div>
+
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="gallery.html#future-collection" data-en="Future Concepts" data-fr="Concepts futuristes">Future Concepts</a>
+                <a href="about.html" data-en="About Us" data-fr="À propos">About Us</a>
+                <a href="contact.html" data-en="Contact Us" data-fr="Contactez-nous">Contact Us</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational portfolio project. Automobile images are artistic representations. Future concepts are fictional. Not affiliated with any automobile manufacturer." data-fr="Un projet de portfolio éducatif indépendant. Les images automobiles sont des représentations artistiques. Les concepts futuristes sont fictifs. Aucune affiliation avec un constructeur automobile.">An independent educational portfolio project. Automobile images are artistic representations. Future concepts are fictional. Not affiliated with any automobile manufacturer.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+
+        <figure class="lightbox-content">
+            <img id="lightboxImage" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+
+        <button type="button" class="lightbox-next" id="lightboxNext" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <!-- Back to Top -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+</body>
+</html>

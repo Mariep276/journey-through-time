@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Journey Through Time, an independent bilingual virtual automobile museum.">
+    <title>Journey Through Time | Contact</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/app.css">
+    <script src="js/app.js" defer></script>
+    <style>
+        .contact-page .hero {
+            height: auto;
+            min-height: 0;
+        }
+
+        .contact-page .hero-image-button {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .contact-page .hero-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .contact-signature {
+            background: #A54B24;
+            color: #FFF9EF;
+            border-top: 1px solid #D4AF70;
+            border-bottom: 1px solid #D4AF70;
+        }
+
+        .contact-signature .section-heading h2,
+        .contact-signature .eyebrow {
+            color: #F5D69B;
+        }
+
+        .contact-signature .section-heading p {
+            color: #FFF9EF;
+        }
+
+        .contact-introduction {
+            max-width: 950px;
+            margin: 0 auto;
+            text-align: center;
+            line-height: 1.9;
+            font-size: 1.08rem;
+        }
+
+        .contact-introduction p {
+            margin-bottom: 20px;
+        }
+
+        .contact-options {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .contact-option {
+            padding: 35px 25px;
+            background: #FFF9EF;
+            color: #352218;
+            border: 1px solid #D4AF70;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .contact-option i {
+            font-size: 2.5rem;
+            color: #A54B24;
+            margin-bottom: 20px;
+        }
+
+        .contact-option h3 {
+            color: #A54B24;
+            margin-bottom: 15px;
+        }
+
+        .contact-option p {
+            color: #352218;
+            line-height: 1.8;
+        }
+
+        .contact-option:nth-child(even) {
+            background: #A54B24;
+        }
+
+        .contact-option:nth-child(even) h3,
+        .contact-option:nth-child(even) i {
+            color: #F5D69B;
+        }
+
+        .contact-option:nth-child(even) p {
+            color: #FFF9EF;
+        }
+
+        .contact-form-panel {
+            max-width: 850px;
+            margin: 35px auto 0;
+            padding: 45px;
+            background: #FFF9EF;
+            color: #352218;
+            border: 2px solid #D4AF70;
+            border-radius: 8px;
+            box-shadow: 0 12px 35px rgba(53, 34, 24, 0.2);
+        }
+
+        .contact-form-panel h3 {
+            color: #A54B24;
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-form-description {
+            text-align: center;
+            color: #352218;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .contact-form-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .contact-field {
+            margin-bottom: 22px;
+        }
+
+        .contact-field label {
+            display: block;
+            color: #352218;
+            font-weight: 600;
+            margin-bottom: 9px;
+        }
+
+        .contact-field input,
+        .contact-field select,
+        .contact-field textarea {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #D4AF70;
+            border-radius: 5px;
+            background: #FFFFFF;
+            color: #352218;
+            font: inherit;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-field input:focus,
+        .contact-field select:focus,
+        .contact-field textarea:focus {
+            outline: none;
+            border-color: #A54B24;
+            box-shadow: 0 0 0 3px rgba(165, 75, 36, 0.15);
+        }
+
+        .contact-field textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+
+        .contact-consent {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 20px 0 25px;
+            color: #352218;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .contact-consent input {
+            accent-color: #A54B24;
+            margin-top: 5px;
+            flex-shrink: 0;
+        }
+
+        .contact-submit {
+            display: block;
+            width: 100%;
+            padding: 16px 25px;
+            background: #A54B24;
+            color: #FFF9EF;
+            border: 1px solid #D4AF70;
+            border-radius: 5px;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .contact-submit:hover {
+            background: #843B1C;
+            transform: translateY(-2px);
+        }
+
+        .contact-submit:disabled {
+            opacity: 0.65;
+            cursor: wait;
+            transform: none;
+        }
+
+        .contact-submit i {
+            margin-right: 8px;
+        }
+
+        .contact-privacy {
+            margin-top: 22px;
+            color: #352218;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            text-align: center;
+        }
+
+        .contact-status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .contact-status.success {
+            background: #E7F3E9;
+            color: #245B35;
+            border: 1px solid #8DBA98;
+        }
+
+        .contact-status.error {
+            background: #FCE9E7;
+            color: #922F25;
+            border: 1px solid #DDA29B;
+        }
+
+        .contact-social {
+            text-align: center;
+            margin: 40px auto 0;
+        }
+
+        .contact-social h3 {
+            color: #F5D69B;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .contact-social p {
+            color: #FFF9EF;
+            margin-bottom: 22px;
+        }
+
+        .contact-social-links {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .contact-social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 55px;
+            height: 55px;
+            border: 1px solid #D4AF70;
+            border-radius: 50%;
+            background: #843B1C;
+            color: #F5D69B;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+        }
+
+        .contact-social-link:hover {
+            transform: translateY(-5px);
+            background: #F5D69B;
+            color: #843B1C;
+        }
+
+        .contact-social-link[aria-disabled="true"] {
+            cursor: default;
+        }
+
+        .contact-social .social-note {
+            margin-top: 18px;
+            font-size: 0.85rem;
+        }
+
+        @media (hover: hover) {
+            .contact-option:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 15px 30px rgba(53, 34, 24, 0.25);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .contact-options,
+            .contact-form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-options {
+                gap: 20px;
+            }
+
+            .contact-form-panel {
+                padding: 25px 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .contact-option,
+            .contact-submit,
+            .contact-social-link {
+                transition: none;
+            }
+
+            .contact-option:hover,
+            .contact-submit:hover,
+            .contact-social-link:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="contact-page">
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <div class="brand-text">
+                    <span class="brand-name">Journey Through Time</span>
+                    <span class="brand-subtitle">Voyage à travers le temps</span>
+                </div>
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                    <li><a href="history.html" data-en="History" data-fr="Histoire">History</a></li>
+                    <li><a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a></li>
+                    <li><a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a></li>
+                    <li><a href="innovation.html" data-en="Innovation" data-fr="Innovation">Innovation</a></li>
+                    <li><a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a></li>
+                    <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page" data-en="Contact" data-fr="Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button type="button" class="language-button" data-lang="en">EN</button>
+                <span>|</span>
+                <button type="button" class="language-button" data-lang="fr">FR</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact Banner -->
+        <section class="hero">
+            <button type="button" class="hero-image-button lightbox-trigger" data-image="images/contact-banner.png" data-caption-en="Contact Journey Through Time — every conversation begins a new journey." data-caption-fr="Contactez Voyage à travers le temps — chaque conversation commence un nouveau voyage.">
+                <img class="hero-image" src="images/contact-banner.png" alt="Journey Through Time contact exhibition">
+            </button>
+            <button type="button" class="hero-expand lightbox-trigger" aria-label="Enlarge banner" data-image="images/contact-banner.png" data-caption-en="Contact Journey Through Time — every conversation begins a new journey." data-caption-fr="Contactez Voyage à travers le temps — chaque conversation commence un nouveau voyage.">
+                <i class="fa-solid fa-expand"></i>
+            </button>
+        </section>
+
+        <!-- Welcome -->
+        <section class="section welcome-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Every Conversation Begins a Journey" data-fr="Chaque conversation commence un voyage">Every Conversation Begins a Journey</span>
+                    <h2 data-en="We Would Love to Hear from You" data-fr="Nous serions ravis de vous lire">We Would Love to Hear from You</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="contact-introduction">
+                    <p data-en="Thank you for exploring Journey Through Time. Whether you are passionate about automotive history, fascinated by technological innovation or inspired by our imaginative future collection, we welcome your questions and reflections." data-fr="Merci d'explorer Voyage à travers le temps. Que vous soyez passionné par l'histoire automobile, fasciné par l'innovation technologique ou inspiré par notre collection imaginaire du futur, nous accueillons vos questions et vos réflexions.">Thank you for exploring Journey Through Time. Whether you are passionate about automotive history, fascinated by technological innovation or inspired by our imaginative future collection, we welcome your questions and reflections.</p>
+                    <p data-en="Your feedback contributes to the continuing development of this independent digital exhibition. Professional inquiries and opportunities for creative collaboration are also welcome." data-fr="Vos commentaires contribuent au développement continu de cette exposition numérique indépendante. Les demandes professionnelles et les possibilités de collaboration créative sont également les bienvenues.">Your feedback contributes to the continuing development of this independent digital exhibition. Professional inquiries and opportunities for creative collaboration are also welcome.</p>
+                </div>
+
+                <div class="contact-options">
+                    <article class="contact-option">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                        <h3 data-en="General Inquiries" data-fr="Demandes générales">General Inquiries</h3>
+                        <p data-en="Share your questions about our virtual museum, automotive heritage and digital exhibition." data-fr="Partagez vos questions concernant notre musée virtuel, le patrimoine automobile et notre exposition numérique.">Share your questions about our virtual museum, automotive heritage and digital exhibition.</p>
+                    </article>
+                    <article class="contact-option">
+                        <i class="fa-solid fa-comments"></i>
+                        <h3 data-en="Portfolio Feedback" data-fr="Commentaires sur le portfolio">Portfolio Feedback</h3>
+                        <p data-en="Share your impressions of the website, its design and your interactive experience." data-fr="Partagez vos impressions sur le site, son design et votre expérience interactive.">Share your impressions of the website, its design and your interactive experience.</p>
+                    </article>
+                    <article class="contact-option">
+                        <i class="fa-solid fa-handshake"></i>
+                        <h3 data-en="Professional Opportunities" data-fr="Opportunités professionnelles">Professional Opportunities</h3>
+                        <p data-en="Connect regarding web development, creative projects and potential professional collaborations." data-fr="Échangeons au sujet du développement web, des projets créatifs et des collaborations professionnelles potentielles.">Connect regarding web development, creative projects and potential professional collaborations.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="section contact-signature" id="contact-form">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="Let Us Connect" data-fr="Entrons en contact">Let Us Connect</span>
+                    <h2 data-en="Send Us a Message" data-fr="Envoyez-nous un message">Send Us a Message</h2>
+                    <div class="decorative-line"></div>
+                    <p data-en="We welcome your thoughts, questions and professional inquiries." data-fr="Nous accueillons vos réflexions, vos questions et vos demandes professionnelles.">We welcome your thoughts, questions and professional inquiries.</p>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h3 data-en="Contact Form" data-fr="Formulaire de contact">Contact Form</h3>
+                    <p class="contact-form-description" data-en="Please complete the form below. All fields marked with an asterisk are required." data-fr="Veuillez remplir le formulaire ci-dessous. Tous les champs marqués d'un astérisque sont obligatoires.">Please complete the form below. All fields marked with an asterisk are required.</p>
+
+                    <form id="journeyContactForm" action="https://formspree.io/f/maejvzrk" method="POST">
+                        <input type="hidden" name="_subject" value="Journey Through Time - New Contact Message">
+                        <input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off">
+
+                        <div class="contact-form-row">
+                            <div class="contact-field">
+                                <label for="fullName" data-en="Full Name *" data-fr="Nom complet *">Full Name *</label>
+                                <input type="text" id="fullName" name="name" autocomplete="name" maxlength="100" required>
+                            </div>
+                            <div class="contact-field">
+                                <label for="emailAddress" data-en="Email Address *" data-fr="Adresse courriel *">Email Address *</label>
+                                <input type="email" id="emailAddress" name="email" autocomplete="email" maxlength="254" required>
+                            </div>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="inquiryType" data-en="Inquiry Type *" data-fr="Type de demande *">Inquiry Type *</label>
+                            <select id="inquiryType" name="inquiry" required>
+                                <option value="" disabled selected data-en="Select an inquiry type" data-fr="Sélectionnez un type de demande">Select an inquiry type</option>
+                                <option value="General Inquiry" data-en="General Inquiry" data-fr="Demande générale">General Inquiry</option>
+                                <option value="Automotive History" data-en="Automotive History" data-fr="Histoire automobile">Automotive History</option>
+                                <option value="Future Concepts" data-en="Future Concepts" data-fr="Concepts du futur">Future Concepts</option>
+                                <option value="Portfolio Feedback" data-en="Portfolio Feedback" data-fr="Commentaires sur le portfolio">Portfolio Feedback</option>
+                                <option value="Professional Opportunities" data-en="Professional Opportunities" data-fr="Opportunités professionnelles">Professional Opportunities</option>
+                                <option value="Other" data-en="Other" data-fr="Autre">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="messageSubject" data-en="Subject *" data-fr="Objet *">Subject *</label>
+                            <input type="text" id="messageSubject" name="subject" maxlength="150" required>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="contactMessage" data-en="Your Message *" data-fr="Votre message *">Your Message *</label>
+                            <textarea id="contactMessage" name="message" rows="7" maxlength="5000" required></textarea>
+                        </div>
+
+                        <div class="contact-consent">
+                            <input type="checkbox" id="contactConsent" name="consent" value="Agreed" required>
+                            <label for="contactConsent" data-en="I consent to the transmission of my information through Formspree for the purpose of responding to my inquiry." data-fr="Je consens à la transmission de mes renseignements par Formspree afin de recevoir une réponse à ma demande.">I consent to the transmission of my information through Formspree for the purpose of responding to my inquiry.</label>
+                        </div>
+
+                        <button type="submit" class="contact-submit" id="contactSubmit">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span id="contactSubmitText" data-en="Send Message" data-fr="Envoyer le message">Send Message</span>
+                        </button>
+
+                        <div id="contactStatus" class="contact-status" role="status" aria-live="polite" hidden></div>
+
+                        <p class="contact-privacy" data-en="This form is intended for general inquiries and professional correspondence. Please do not submit sensitive or confidential personal information." data-fr="Ce formulaire est destiné aux demandes générales et à la correspondance professionnelle. Veuillez ne pas transmettre de renseignements personnels sensibles ou confidentiels.">This form is intended for general inquiries and professional correspondence. Please do not submit sensitive or confidential personal information.</p>
+                    </form>
+                </div>
+
+                <!-- Social Media -->
+                <div class="contact-social">
+                    <h3 data-en="Stay Connected" data-fr="Restons en contact">Stay Connected</h3>
+                    <p data-en="Discover creativity, inspiration and professional connections." data-fr="Découvrez la créativité, l'inspiration et les relations professionnelles.">Discover creativity, inspiration and professional connections.</p>
+                 <div class="contact-social-links">
+    <a class="contact-social-link" id="instagramLink" href="https://www.instagram.com/denpierry201akalovesmile/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a class="contact-social-link" id="linkedinLink" href="https://www.linkedin.com/in/marline-pierre-pierre-03b672b4" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+</div>
+ <span class="contact-social-link" id="instagramLink" role="link" aria-label="Instagram" aria-disabled="true">
+  <i class="fa-brands fa-instagram"></i>
+        </span>
+        <span class="contact-social-link" id="linkedinLink" role="link" aria-label="LinkedIn" aria-disabled="true">
+         <i class="fa-brands fa-linkedin-in"></i>
+         </span>
+         </div>
+         <p class="social-note" data-en="Social profile links coming soon." data-fr="Liens vers les profils sociaux bientôt disponibles.">Social profile links coming soon.</p>
+       </div>
+         </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow" data-en="An Exhibition Without Borders" data-fr="Une exposition sans frontières">An Exhibition Without Borders</span>
+                    <h2 data-en="Wherever You Are, the Journey Continues" data-fr="Où que vous soyez, le voyage se poursuit">Wherever You Are, the Journey Continues</h2>
+                    <div class="decorative-line"></div>
+                </div>
+                <div class="contact-introduction">
+                    <p data-en="Journey Through Time is an independent virtual automobile museum and educational web development portfolio project. Our exhibition exists entirely online, welcoming visitors from around the world." data-fr="Voyage à travers le temps est un musée automobile virtuel indépendant et un projet de portfolio éducatif en développement web. Notre exposition existe entièrement en ligne et accueille des visiteurs du monde entier.">Journey Through Time is an independent virtual automobile museum and educational web development portfolio project. Our exhibition exists entirely online, welcoming visitors from around the world.</p>
+                    <p data-en="Thank you for being part of our journey through history, innovation and imagination." data-fr="Merci de faire partie de notre voyage à travers l'histoire, l'innovation et l'imagination.">Thank you for being part of our journey through history, innovation and imagination.</p>
+                    <a href="index.html" class="btn btn-primary" data-en="Return to the Journey" data-fr="Reprendre le voyage">Return to the Journey</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="Journey Through Time logo">
+                <h3>Journey Through Time</h3>
+                <p>Voyage à travers le temps</p>
+                <p data-en="A celebration of automotive history, craftsmanship and imagination." data-fr="Une célébration de l'histoire automobile, du savoir-faire et de l'imagination.">A celebration of automotive history, craftsmanship and imagination.</p>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Explore" data-fr="Explorer">Explore</h3>
+                <a href="index.html" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="history.html" data-en="History" data-fr="Histoire">History</a>
+                <a href="decades.html" data-en="Decades" data-fr="Décennies">Decades</a>
+                <a href="legendary.html" data-en="Legendary Cars" data-fr="Voitures légendaires">Legendary Cars</a>
+            </div>
+            <div class="footer-links">
+                <h3 data-en="Discover" data-fr="Découvrir">Discover</h3>
+                <a href="innovation.html">Innovation</a>
+                <a href="gallery.html" data-en="Gallery" data-fr="Galerie">Gallery</a>
+                <a href="about.html" data-en="About" data-fr="À propos">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> Journey Through Time. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+            <p class="disclaimer" data-en="An independent educational portfolio project. Automobile illustrations are artistic interpretations. Future vehicles are fictional concepts. No affiliation with automobile manufacturers." data-fr="Un projet de portfolio éducatif indépendant. Les illustrations automobiles sont des interprétations artistiques. Les véhicules du futur sont des concepts fictifs. Aucune affiliation avec les constructeurs automobiles.">An independent educational portfolio project. Automobile illustrations are artistic interpretations. Future vehicles are fictional concepts. No affiliation with automobile manufacturers.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" id="lightboxPrev" class="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <figure class="lightbox-content">
+            <img id="lightboxImage" src="images/logo.png" alt="Enlarged exhibition image">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button type="button" id="lightboxNext" class="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        const journeyForm = document.getElementById("journeyContactForm");
+        const contactSubmit = document.getElementById("contactSubmit");
+        const contactSubmitText = document.getElementById("contactSubmitText");
+        const contactStatus = document.getElementById("contactStatus");
+
+        let isSubmitting = false;
+        let submissionResult = "";
+
+        const contactMessages = {
+            en: {
+                sending: "Sending your message...",
+                send: "Send Message",
+                success: "Thank you! Your message has been submitted successfully.",
+                error: "Your message could not be sent. Please try again later."
+            },
+            fr: {
+                sending: "Envoi de votre message...",
+                send: "Envoyer le message",
+                success: "Merci ! Votre message a été envoyé avec succès.",
+                error: "Votre message n'a pas pu être envoyé. Veuillez réessayer plus tard."
+            }
+        };
+
+        function getContactLanguage() {
+            return document.documentElement.lang.toLowerCase().startsWith("fr") ? "fr" : "en";
+        }
+
+        function updateContactMessages() {
+            const messages = contactMessages[getContactLanguage()];
+
+            contactSubmitText.textContent = isSubmitting ? messages.sending : messages.send;
+
+            if (submissionResult) {
+                contactStatus.textContent = messages[submissionResult];
+            }
+        }
+
+        const contactLanguageObserver = new MutationObserver(updateContactMessages);
+
+        contactLanguageObserver.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ["lang"]
+        });
+
+        journeyForm.addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            if (isSubmitting || !journeyForm.reportValidity()) {
+                return;
+            }
+
+            isSubmitting = true;
+            submissionResult = "";
+            contactSubmit.disabled = true;
+            contactStatus.hidden = true;
+
+            updateContactMessages();
+
+            try {
+                const response = await fetch(journeyForm.action, {
+                    method: "POST",
+                    body: new FormData(journeyForm),
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                });
+
+                if (!response.ok) {
+                    throw new Error("Form submission failed.");
+                }
+
+                submissionResult = "success";
+                contactStatus.className = "contact-status success";
+                journeyForm.reset();
+            } catch (error) {
+                submissionResult = "error";
+                contactStatus.className = "contact-status error";
+            } finally {
+                isSubmitting = false;
+                contactSubmit.disabled = false;
+                contactStatus.hidden = false;
+
+                updateContactMessages();
+            }
+        });
+    </script>
+</body>
+</html>
