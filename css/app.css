@@ -1574,3 +1574,24 @@ p {
     gap: 15px;
     margin: 0;
 }
+/* Home Banner - Full Image Display */
+.home-hero {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+}
+
+.home-hero .hero-image-button {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.home-hero .hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
